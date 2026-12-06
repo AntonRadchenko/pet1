@@ -1,3 +1,5 @@
+![CI](https://github.com/AntonRadchenko/pet1/actions/workflows/ci.yml/badge.svg)
+
 ## Запуск базы данных (PostgreSQL)
 
 База данных запускается в Docker-контейнере:
