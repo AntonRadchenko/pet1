@@ -1,0 +1,5 @@
+package: placeholder  # не важно, переопределится -package
+generate:
+  strict-server: true
+  std-http-server: true
+  models: true  # генерирует модели ВМЕСТЕ с API

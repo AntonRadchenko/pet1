@@ -1,0 +1,1 @@
+ALTER TABLE task_structs ALTER COLUMN user_id DROP NOT NULL;

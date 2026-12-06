@@ -1,0 +1,28 @@
+version: "2"
+linters:
+  default: none
+  enable:
+    - govet
+    - errcheck
+    - staticcheck
+    - ineffassign
+    - misspell
+    - revive
+    - gosec
+  exclusions:
+    presets:
+      - comments
+      - std-error-handling
+      - common-false-positives
+      - legacy
+    rules:
+      # имена методов хендлеров продиктованы сгенерированным интерфейсом - оставляем как есть
+      - linters:
+          - revive
+        text: "var-naming: method"
+        path: "internal/web/(tasks|users)/.*"
+            # репозитории возвращают приватные БД-модели намеренно: модель не должна торчать из пакета
+      - linters:
+          - revive
+        text: "unexported-return"
+        path: "internal/(task|user)/.*"

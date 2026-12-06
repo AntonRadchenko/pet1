@@ -1,0 +1,24 @@
+# бинарники
+/app
+/pet1
+*.exe
+
+# Переменные окружения
+.env
+.env.local
+
+# .DS_Store
+.DS_Store
+
+# сoverage-файлы
+*.out
+coverage.txt
+coverage.html
+
+# IDE
+.vscode/
+.idea/
+
+# секреты 
+.env
+

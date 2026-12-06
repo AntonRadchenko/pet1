@@ -1,0 +1,18 @@
+template: testify
+packages:
+  github.com/AntonRadchenko/WebPet1/internal/task:
+    config:
+      dir: "{{.InterfaceDir}}"
+      filename: "mock_repository_test.go"
+      pkgname: "{{.SrcPackageName}}"
+      structname: "Mock{{.InterfaceName}}"
+    interfaces:
+      Repository: {}
+  github.com/AntonRadchenko/WebPet1/internal/user:
+    config:
+      dir: "{{.InterfaceDir}}"
+      filename: "mock_repository_test.go"
+      pkgname: "{{.SrcPackageName}}"
+      structname: "Mock{{.InterfaceName}}"
+    interfaces:
+      Repository: {}
