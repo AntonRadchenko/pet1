@@ -1,4 +1,20 @@
+# pet1
+
 ![CI](https://github.com/AntonRadchenko/pet1/actions/workflows/ci.yml/badge.svg)
+
+REST API для задач и пользователей на Go и PostgreSQL. Учебный проект, который я довёл до состояния, близкого к рабочему: миграции, тесты с моками, линтер и CI в GitHub Actions.
+
+## Что внутри
+- API описан в OpenAPI, код хендлеров генерируется через oapi-codegen
+- слои: хендлеры, сервис, репозиторий, поверх репозитория логирующий декоратор
+- GORM и PostgreSQL, миграции лежат в `migrations/`
+- ошибки и транзакции вынесены в отдельные пакеты
+- тесты на testify и моки из mockery
+- конфигурация через переменные окружения, пример в `.env.example`
+- CI: форматирование, vet, golangci-lint, миграции и тесты с `-race`
+
+Подробнее про паттерны в `docs/patterns.md`.
+
 
 ## Запуск базы данных (PostgreSQL)
 
