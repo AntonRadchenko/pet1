@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/AntonRadchenko/pet1/actions/workflows/ci.yml/badge.svg)
 
-REST API для задач и пользователей на Go и PostgreSQL. Учебный проект, который я довёл до состояния, близкого к рабочему: миграции, тесты с моками, линтер и CI в GitHub Actions.
+REST API для задач и пользователей на Go и PostgreSQL. Учебный проект, который я довёл до состояния, близкого к рабочему: миграции, тесты с моками, линтер и CI в GitHub Actions, Применение паттернов проектирования, например Decorator, Functional Options, Strategy.
 
 ## Что внутри
 - API описан в OpenAPI, код хендлеров генерируется через oapi-codegen
